@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: hsl(194, 83%, 68%);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: hwb(327 47% 5%);
+}
+ul{
+    list-style-type: square;
+
+}
+.card.img{
+    height: 200px;
+    object-fit: cover;
+}
+
+.navbar {
+    background-color: #004aad !important; /* Azul más fuerte */
+}
+
+
+.navbar .nav-link {
+    color: white !important;
+}
+
+
+.navbar .nav-link:hover {
+    color: #ffcc00 !important; /* Amarillo de ejemplo */
+}
